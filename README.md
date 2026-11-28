@@ -2,7 +2,7 @@
 
 > A curated collection of open-source projects built by the amazing CrewAI community.  
 > Discover ideas to help you unlock the full potential of AI Agents using CrewAI.
-h
+
 ---
 
 ## Table of Contents
